@@ -38,4 +38,4 @@
 * Swapna -- [Erase Game](https://swapna17.github.io/AtoZ/week1/) tried to play around with the Erasure Machine 
 * Tong --
 * Yeseul --
-* Zach --
+* Zach -- [Switch Verbs](http://zachcoble.com/itp/a2z-wk1/) attempt at madlib generator
