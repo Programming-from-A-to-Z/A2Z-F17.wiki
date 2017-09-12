@@ -35,7 +35,7 @@
 * Richard --
 * Scott --
 * Se Young --
-* Swapna -- [Erase Game](http://127.0.0.1:8080/#0)
+* Swapna -- [Erase Game](http://127.0.0.1:8080/#0)tried to play around with the Erasure Machine sample code
 * Tong --
 * Yeseul --
 * Zach --
