@@ -35,7 +35,7 @@
 * Richard --
 * Scott --
 * Se Young --
-* Swapna --
+* Swapna -- [Erase Game](http://127.0.0.1:8080/#0
 * Tong --
 * Yeseul --
 * Zach --
