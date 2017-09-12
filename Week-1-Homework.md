@@ -32,7 +32,6 @@
 * Nitish --
 * Nouf -- 
 * Paula --https://pauvic.github.io/AtoZ_myNewWork/SC_Interactive_Week1/
-* Richard --
 * Scott --
 * Annie -- [Slowly Responding](https://sseyyo.github.io/A2Z/WEEK01/)
 * Swapna -- [Erase Game](https://swapna17.github.io/AtoZ/week1/) tried to play around with the Erasure Machine 
