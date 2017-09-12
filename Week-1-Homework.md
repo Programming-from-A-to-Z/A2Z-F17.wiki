@@ -28,7 +28,7 @@
 * Jennifer -- [Seeing Colors](https://jenntis.github.io/A2Z-Week1/) Using erasure example to erase everything except colors in Arthur Rimbaud's "Vowels"
 * Laura -- [Odyssey in Themed Chapters](https://lauraykerr.github.io/text%20exercise%201/)
 * Kenzo -- [Erasing the Santa Ana](https://oznekenzo.github.io/programmingAtoZ/ErasureMethod/)
-* Michael --
+* Michael -- [Fiction](http://console.mgs.nyc/)
 * Nitish --
 * Nouf -- 
 * Paula --https://pauvic.github.io/AtoZ_myNewWork/SC_Interactive_Week1/
