@@ -39,3 +39,4 @@
 * Tong --
 * Yeseul --
 * Zach -- [Switch Verbs](http://zachcoble.com/itp/a2z-wk1/) attempt at madlib generator
+* Richard -- [The Last Question](https://rlapham.github.io/JS/last_question/)
