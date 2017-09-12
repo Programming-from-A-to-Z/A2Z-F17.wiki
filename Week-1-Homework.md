@@ -26,7 +26,7 @@
 * Utsav -- [Venting Machine](https://utsavchadha.github.io/venting_machine/), speech recognition system that records a transcript, produces subtitles, creates a word cloud and some simple visualizations.
 * Melissa -- [Cyclic Translator](https://github.com/mejiasparker/a2z/tree/master/cyclic-translator)
 * Jennifer -- 
-* Laura -- 
+* Laura -- [Odyssey in Themed Chapters](https://lauraykerr.github.io/text%20exercise%201/)
 * Maxwell -- 
 * Michael --
 * Nitish --
