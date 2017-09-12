@@ -31,7 +31,7 @@
 * Michael --
 * Nitish --
 * Nouf -- 
-* Paula --
+* Paula --https://pauvic.github.io/AtoZ_myNewWork/SC_Interactive_Week1/
 * Richard --
 * Scott --
 * Annie -- [Slowly Responding](https://sseyyo.github.io/A2Z/WEEK01/)
