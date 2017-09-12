@@ -34,7 +34,7 @@
 * Paula --
 * Richard --
 * Scott --
-* Annie -- [Slowly Responding] (https://sseyyo.github.io/A2Z/WEEK01/)
+* Annie -- [Slowly Responding](https://sseyyo.github.io/A2Z/WEEK01/)
 * Swapna -- [Erase Game](http://127.0.0.1:8080/#0) tried to play around with the Erasure Machine 
 * Tong --
 * Yeseul --
