@@ -35,7 +35,7 @@
 * Richard --
 * Scott --
 * Annie -- [Slowly Responding](https://sseyyo.github.io/A2Z/WEEK01/)
-* Swapna -- [Erase Game](http://127.0.0.1:8080/#0) tried to play around with the Erasure Machine 
+* Swapna -- [Erase Game](https://swapna17.github.io/AtoZ/week1/) tried to play around with the Erasure Machine 
 * Tong --
 * Yeseul --
 * Zach --
