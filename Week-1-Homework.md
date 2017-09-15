@@ -39,3 +39,4 @@
 * Yeseul --
 * Zach -- [Switch Verbs](http://zachcoble.com/itp/a2z-wk1/) attempt at madlib generator
 * Richard -- [The Last Question](https://rlapham.github.io/JS/last_question/) - [Git](https://github.com/Rlapham/JS/tree/master/last_question) - [blog](https://www.richardlapham.com/itp/2017/9/12/the-last-question)
+* Hyunjin -- coming soon!
