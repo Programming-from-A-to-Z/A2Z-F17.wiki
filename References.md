@@ -19,6 +19,7 @@
 * [Darius Kazemi](http://tinysubversions.com/)
 * [Y0UNG-HAE CHANG HEAVY INDUSTRIES](http://www.yhchang.com/)
   * [interview about DAKOTA](http://thestudio.uiowa.edu/tirw/TIRW_Archive/tirweb/feature/younghae/interview.html)
+* [Around the world 4K](https://www.youtube.com/user/aroundtheworld4k) - truly inspiring
 
 ## Installation / Exhibiton work
 * Office of Creative Research
