@@ -29,7 +29,7 @@
 * Laura -- [Odyssey in Themed Chapters](https://lauraykerr.github.io/text%20exercise%201/)
 * Kenzo -- [Erasing the Santa Ana](https://oznekenzo.github.io/programmingAtoZ/ErasureMethod/)
 * Michael -- [Fiction](http://console.mgs.nyc/)
-* Nitish --
+* Nitish --[It's something](https://nitishsw.github.io/A2Z/week1/)
 * Nouf -- 
 * Paula --https://pauvic.github.io/AtoZ_myNewWork/SC_Interactive_Week1/
 * Scott --
