@@ -26,3 +26,4 @@
 * Richard -- [Regex Image](https://rlapham.github.io/JS/Regex%20Photo/), needs some fine and course tuning. 
 * Michael -- [Console Fiction](http://console.mgs.nyc/), incremental updates from last week - added pattern matching to highlight commands and make them clickable. Clickable has since been disabled due to my disliking.
 * Swapna -- [rain poem](https://swapna17.github.io/AtoZ/week2/)
+* Melissa -- [Text Analyzer](https://basic-text-analyzer.herokuapp.com/)
