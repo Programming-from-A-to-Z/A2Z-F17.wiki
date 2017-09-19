@@ -28,3 +28,11 @@
 * Swapna -- [rain poem](https://swapna17.github.io/AtoZ/week2/)
 * Melissa -- [Text Analyzer](https://basic-text-analyzer.herokuapp.com/)
 * Tong -- [Today's nonsense](https://xitong-hsu.github.io/rita%20generate%20copy/index.html)
+* Jen
+* Laura
+* Kenzo
+* Nitish
+* Paula
+* Annie
+* Utsav
+* Zach
