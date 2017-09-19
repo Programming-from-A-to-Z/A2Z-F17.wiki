@@ -24,6 +24,6 @@
 * Yeseul -- [color extractor](https://pyeseul.github.io/a2z/week2_color_extractor/), [repo](https://github.com/pyeseul/a2z/tree/master/week2_color_extractor)
 * Nouf -- [Create-A-Story](http://138.197.87.20:3800/), pick words wisely before you drag them to box 
 * Richard -- [Regex Image](https://rlapham.github.io/JS/Regex%20Photo/), needs some fine and course tuning. 
-* Michael -- [Console Fiction](http://console.mgs.nyc/), incremental updates from last week - added pattern matching to highlight commands and make them clickable. Clickable has since been disabled due to my disliking. Please excuse the terrible "story"... :D
+* Michael -- [Console Fiction](http://console.mgs.nyc/), added pattern matching to highlight and transform text to make clear which words are type-able commands. When commands are found, they are substituted with html tags and styling to make them bold and colorful.
 * Swapna -- [rain poem](https://swapna17.github.io/AtoZ/week2/)
 * Melissa -- [Text Analyzer](https://basic-text-analyzer.herokuapp.com/)
