@@ -27,3 +27,4 @@
 * Michael -- [Console Fiction](http://console.mgs.nyc/), added pattern matching to highlight and transform text to make clear which words are type-able commands. When commands are found, they are substituted with html tags and styling to make them bold and colorful.
 * Swapna -- [rain poem](https://swapna17.github.io/AtoZ/week2/)
 * Melissa -- [Text Analyzer](https://basic-text-analyzer.herokuapp.com/)
+* Tong -- [Today's nonsense](https://xitong-hsu.github.io/rita%20generate%20copy/index.html)
