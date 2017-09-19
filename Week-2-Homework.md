@@ -20,4 +20,4 @@
 * Name -- [link name](link url), any comments or other links
 * Koji -- [password checker](https://sleepy-maker.github.io/a2z/week2_password_checker/), [repo](https://github.com/sleepy-maker/a2z/tree/master/week2_password_checker) regular expressions
 * Yeseul -- [color extractor](https://pyeseul.github.io/a2z/week2_color_extractor/), [repo](https://github.com/pyeseul/a2z/tree/master/week2_color_extractor)
-* Nouf -- [Create-A-Story] (http://138.197.87.20:3800/)
+* Nouf -- (Create-A-Story) [http://138.197.87.20:3800/]
