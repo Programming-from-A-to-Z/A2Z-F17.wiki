@@ -1,6 +1,6 @@
 ## Assignment
 1. Create a text processing machine as a single page app and/or design an exercise around regular expressions. Some ideas are:
-    * Chop up a text into words using `split()` and rebuild the text as separate `<span>` elements that you can interact with individually.  Here is [the example I developed in class](https://github.com/shiffman/A2Z-F17/tree/master/inclass/week2/word-interact-youtube) and [a similar sketch I made with this week's videos](https://github.com/shiffman/A2Z-F17/tree/master/inclass/week2/word-interact-youtube).
+    * Chop up a text into words using `split()` and rebuild the text as separate `<span>` elements that you can interact with individually.  [Coming soon is the example I developed in class](coming soon!) and [a similar sketch I made with this week's videos](coming soon!).
     * Create a programmatic version of the algorithm you invented in class and/or for week 1 homework.
     * Analyze the statistical properties of a text like in the [Flesch Index example](https://shiffman.github.io/A2Z-F16/week1-strings/09_flesch). 
     * Create a mad libs generator.
@@ -24,15 +24,4 @@
 * Yeseul -- [color extractor](https://pyeseul.github.io/a2z/week2_color_extractor/), [repo](https://github.com/pyeseul/a2z/tree/master/week2_color_extractor)
 * Nouf -- [Create-A-Story](http://138.197.87.20:3800/), pick words wisely before you drag them to box 
 * Richard -- [Regex Image](https://rlapham.github.io/JS/Regex%20Photo/), needs some fine and course tuning. 
-* Jen
-* Laura
-* Kenzo
-* Melissa
-* Michael
-* Nitish
-* Paula
-* Annie
-* Swapna
-* Utsav
-* Tong
-* Zach
+* Michael -- [Console Fiction](http://console.mgs.nyc/), incremental updates from last week - added pattern matching to highlight commands and make them clickable. Clickable has since been disabled due to my disliking.
