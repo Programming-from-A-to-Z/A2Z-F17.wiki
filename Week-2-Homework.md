@@ -14,6 +14,7 @@
 
 ## Data Source / APIs?
 * add your API / data source here
+* Yeseul -- [NYPL Digital Collections API](http://api.repo.nypl.org/)
 
 ## Add your name / link to your assignment below
 * Name -- [link name](link url), any comments or other links
