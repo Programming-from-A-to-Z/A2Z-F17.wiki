@@ -12,7 +12,7 @@ I encourage you to think of creative interactions other than "submit text via a 
 
 ## Add your name / link to your assignment below
 
-* Koji -- 
+* Koji -- [pull request](https://github.com/dariusk/corpora/pull/277)
 * Yeseul -- 
 * Nouf -- 
 * Richard -- 
