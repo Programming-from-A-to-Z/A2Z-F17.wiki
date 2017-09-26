@@ -25,7 +25,8 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Laura --
 * Kenzo -- [data self portrait](https://oznekenzo.github.io/SelfPortrait/)
 * Nitish -- [Do you need a word?](https://nitishsw.github.io/A2Z/week3/)
-* Paula --
+* Paula --[dreams searcher] (Blog: http://www.paulaleonvendagar.com/2017/09/26/dreams-searcher/   
+           Github: https://github.com/pauvic/AtoZ_myNewWork/tree/master/week3_paula_HW_AtoZ_nlp_json)
 * Annie --
 * Utsav --
 * Zach --
