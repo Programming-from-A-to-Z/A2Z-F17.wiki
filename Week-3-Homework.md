@@ -20,7 +20,7 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Swapna -- 
 * Melissa -- 
 * Tong --
-* Jen --
+* Jenn -- [corpora](https://github.com/dariusk/corpora/blob/master/data/geography/us_state_capitals)
 * Laura --
 * Kenzo -- [data self portrait](https://oznekenzo.github.io/SelfPortrait/)
 * Nitish -- [Do you need a word?](https://nitishsw.github.io/A2Z/week3/)
