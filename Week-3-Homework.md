@@ -23,7 +23,7 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Jen --
 * Laura --
 * Kenzo -- [data self portrait](https://oznekenzo.github.io/SelfPortrait/)
-* Nitish --
+* Nitish -- [Do you need a word? (may need http permission)](https://nitishsw.github.io/A2Z/week3/)
 * Paula --
 * Annie --
 * Utsav --
