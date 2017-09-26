@@ -17,7 +17,7 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Yeseul -- 
 * Nouf -- 
 * Richard -- 
-* Michael -- [Words2Sketch](http://word2sketch.mgs.nyc)
+* Michael -- [Word2Sketch](http://word2sketch.mgs.nyc)
 * Swapna -- 
 * Melissa -- 
 * Tong --[daily mood](https://xitong-hsu.github.io/mood%20generator/wordnik%20API/index.html)
