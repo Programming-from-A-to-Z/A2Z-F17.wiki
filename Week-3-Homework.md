@@ -21,7 +21,7 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Swapna -- 
 * Melissa -- 
 * Tong --[daily mood](https://xitong-hsu.github.io/mood%20generator/wordnik%20API/index.html)
-* Jenn -- [corpora](https://github.com/dariusk/corpora/blob/master/data/geography/us_state_capitals)
+* Jenn -- [corpora](https://github.com/dariusk/corpora/blob/master/data/geography/us_state_capitals) | [Goodnight, _______](https://jenntis.github.io/A2Z-Week3/#)
 * Laura -- [colorText](http://colortext.laurakerry.com/) (need to enable cross-origin resource sharing)
 * Kenzo -- [data self portrait](https://oznekenzo.github.io/SelfPortrait/)
 * Nitish -- [Do you need a word?](https://nitishsw.github.io/A2Z/week3/)
