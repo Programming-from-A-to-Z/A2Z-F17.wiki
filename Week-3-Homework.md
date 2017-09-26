@@ -22,7 +22,7 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Tong --
 * Jen --
 * Laura --
-* Kenzo --
+* Kenzo -- [data self portrait](https://oznekenzo.github.io/SelfPortrait/)
 * Nitish --
 * Paula --
 * Annie --
