@@ -28,4 +28,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Paula --[dreams searcher](http://www.paulaleonvendagar.com/2017/09/26/dreams-searcher/),[Github](https://github.com/pauvic/AtoZ_myNewWork/tree/master/week3_paula_HW_AtoZ_nlp_json),[Corpora](https://github.com/dariusk/corpora/blob/master/data/geography/rivers.json)
 * Annie --
 * Utsav --
-* Zach --
+* Zach [scraping/NER attempt](http://zachcoble.com/itp/a2z-wk3/)
