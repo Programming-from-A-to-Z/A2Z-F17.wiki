@@ -13,7 +13,8 @@ I encourage you to think of creative interactions other than "submit text via a 
 ## Add your name / link to your assignment below
 
 * Koji -- [corpora](https://github.com/dariusk/corpora/blob/master/data/geography/japanese_prefectures.json) |
- [Random Gifs](https://wordnik-giphy.herokuapp.com/) wordnik and giphy api | [repo]() | [json experiment](https://www.instagram.com/p/BZXpsW7BfUv/?taken-by=coder503)
+ [Random Gifs](https://wordnik-giphy.herokuapp.com/) wordnik and giphy api | [repo]() | [How people draw an apple-
+ json experiment](https://www.instagram.com/p/BZXpsW7BfUv/?taken-by=coder503)
 * Yeseul -- 
 * Nouf -- 
 * Richard -- 
