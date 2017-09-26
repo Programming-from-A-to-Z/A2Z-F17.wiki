@@ -20,7 +20,7 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Michael --
 * Swapna -- 
 * Melissa -- 
-* Tong --
+* Tong --[daily mood](https://xitong-hsu.github.io/mood%20generator/wordnik%20API/index.html)
 * Jenn -- [corpora](https://github.com/dariusk/corpora/blob/master/data/geography/us_state_capitals)
 * Laura -- [colorText](http://colortext.laurakerry.com/) (need to enable cross-origin resource sharing)
 * Kenzo -- [data self portrait](https://oznekenzo.github.io/SelfPortrait/)
