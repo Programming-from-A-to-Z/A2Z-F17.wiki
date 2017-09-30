@@ -13,9 +13,11 @@ These categories are loose approximations to mostly just break up the list.  Add
   )
 * [Queer Your Bots: The Bot Builder Roundtable](http://www.autostraddle.com/queer-your-bots-the-bot-builder-roundtable-333806/)
 * [Twitter: Automation rules and best practices](https://support.twitter.com/articles/76915)
+* [Shiffman TwitterBot Slides](https://docs.google.com/presentation/d/1rL95AggCb0EG6sBhZ47OWWgI_t7Hllqbyt4AnD2c3-4/edit?usp=sharing)
 
 ## Bot resources / tutorials
-* [Shiffman Node Bot Tutorials](http://shiffman.net/a2z/twitter-bots/)
+* [Shiffman Node Basics Tutorial](http://shiffman.net/a2z/server-node/) -- only the first two videos are relevant for the bot stuff.
+* [Shiffman Twitter Bot Tutorials](http://shiffman.net/a2z/twitter-bots/)
 * [CheapBotsDoneQuick](http://cheapbotsdonequick.com/)
 * [Allison Parrish spreadsheet bot tutorial](http://air.decontextualize.com/twitterbot/)
 * [Allison Parrish bot workshop notes](https://gist.github.com/aparrish/3ee64d07f0a00b08618a)
