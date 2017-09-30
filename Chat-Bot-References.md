@@ -28,6 +28,7 @@
     * Deploying
         * [To AWS Lamda](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/deploying-a-sample-skill-to-aws-lambda)
         * [Deploying Somewhere Else](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/deploying-a-sample-skill-as-a-web-service)
+* [What is AWS Lambda](http://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
 * [Code Academy Alexa Tutorial](https://www.codecademy.com/learn/learn-alexa-skills-kit)
 * Alexa-JS Node Package (not official Amazon tool)
     * [Alexa-JS Github](https://github.com/alexa-js/alexa-app)
