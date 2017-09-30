@@ -7,8 +7,16 @@ These categories are loose approximations to mostly just break up the list.  Add
 ## Conceptual Landscape
 * [Darius Kazemi Eyeo talk](https://vimeo.com/112289364)
 * [Allison Parrish History of Bots Slides](https://s3.amazonaws.com/aparrish/bots+bots+bots.pdf)
+* [12 Weird, Excellent Twitter Bots Chosen by Twitter’s Best Bot-Makers](http://nymag.com/following/2015/11/12-weirdest-funniest-smartest-twitter-bots.html)
+* [Some Strategies of Bot Poetics](https://harrygiles.org/2016/04/06/some-strategies-of-bot-poetics/)
+* [How to Make a Bot That Isn't Racist](http://motherboard.vice.com/read/how-to-make-a-not-racist-bot
+  )
+* [Queer Your Bots: The Bot Builder Roundtable](http://www.autostraddle.com/queer-your-bots-the-bot-builder-roundtable-333806/)
+* [Twitter: Automation rules and best practices](https://support.twitter.com/articles/76915)
 
 ## Bot resources / tutorials
+* [Shiffman Node Bot Tutorials](http://shiffman.net/a2z/twitter-bots/)
+* [CheapBotsDoneQuick](http://cheapbotsdonequick.com/)
 * [Allison Parrish spreadsheet bot tutorial](http://air.decontextualize.com/twitterbot/)
 * [Allison Parrish bot workshop notes](https://gist.github.com/aparrish/3ee64d07f0a00b08618a)
 * [Allison Parrish node bot example](https://github.com/aparrish/example-twitter-bot-node)
