@@ -28,7 +28,7 @@
     * Deploying
         * [To AWS Lamda](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/deploying-a-sample-skill-to-aws-lambda)
         * [Deploying Somewhere Else](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/deploying-a-sample-skill-as-a-web-service)
-
+* [Code Academy Alexa Tutorial](https://www.codecademy.com/learn/learn-alexa-skills-kit)
 * Alexa-JS Node Package (not official Amazon tool)
     * [Alexa-JS Github](https://github.com/alexa-js/alexa-app)
     * [video walkthrough](https://www.youtube.com/watch?v=pzM4jv7k7Rg), [code and notes](https://github.com/dblock/alexa-parrot) -- uses something called Apex, but I find it easier to just upload a zip.
