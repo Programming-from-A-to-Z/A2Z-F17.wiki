@@ -1,6 +1,4 @@
-# Bot Project
-
-### Bots! (Due Oct 10)
+## Bots! (Due Oct 10)
 1. Create a Bot For the purposes of this class, I'm defining a bot as "a computer program which conducts a conversation via auditory or textual methods." This can be applied very broadly, that conversation can be one-sided, two-sided, multi-sided, and it's optional whether there are humans involved at all!
     * [Twitter Bot Tutorials and Resources](https://github.com/shiffman/A2Z-F16/wiki/Twitter-Bot-References)
     * [Chat Bot Tutorials and Resources](https://github.com/shiffman/A2Z-F16/wiki/Chat-Bot-References)
