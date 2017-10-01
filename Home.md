@@ -7,3 +7,5 @@
 ## Other pages
 
 * [Project inspiration / references](https://github.com/shiffman/A2Z-F17/wiki/References)
+* [Chat Bot Resources](https://github.com/shiffman/A2Z-F17/wiki/Chat-Bot-References)
+* [Twitter Bot Resources](https://github.com/shiffman/A2Z-F17/wiki/Chat-Bot-References)
