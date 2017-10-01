@@ -1,1 +1,15 @@
 # Bot Project
+
+### Bots! (Due Oct 10)
+1. Create a Bot For the purposes of this class, I'm defining a bot as "a computer program which conducts a conversation via auditory or textual methods." This can be applied very broadly, that conversation can be one-sided, two-sided, multi-sided, and it's optional whether there are humans involved at all!
+* [Twitter Bot Tutorials and Resources](https://github.com/shiffman/A2Z-F16/wiki/Twitter-Bot-References)
+* [Chat Bot Tutorials and Resources](https://github.com/shiffman/A2Z-F16/wiki/Chat-Bot-References]
+* [Twitter Bot Example Code](https://github.com/shiffman/A2Z-F17/tree/master/week4-twitter)
+* [Alexa Example Code](https://github.com/shiffman/A2Z-F17/tree/master/week4-alexa/)
+* [RiveScript and p5.Speech Example Code](https://github.com/shiffman/A2Z-F17/tree/master/week4-chatbots)
+2. Using a blog, medium, or some other post, write up a short description of your experience making the bot.  Embed a few tweets as part of the documentation.
+
+## Add your bot links and blog posts  !
+
+
+ 
