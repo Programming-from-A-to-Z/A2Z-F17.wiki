@@ -10,6 +10,19 @@
 ## Links to your bot / blog post below
 * Nouf - [I-am-not-your-bot](http://www.noufaljo.com/?p=377)
 * Koji - [GifSender](https://github.com/orz-orz-orz-orz-orz/a2z/tree/master/chat_bot) Alexa Skill
-
+* Yeseul -- 
+* Richard -- 
+* Michael 
+* Swapna 
+* Melissa -- 
+* Tong --
+* Jenn -- 
+* Laura -- 
+* Kenzo -- 
+* Nitish -- 
+* Paula --
+* Annie --
+* Utsav --
+* Zach --
 
  
