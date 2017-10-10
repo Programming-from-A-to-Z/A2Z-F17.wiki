@@ -23,6 +23,6 @@
 * Paula --
 * Annie --
 * Utsav --
-* Zach -- [Ernest Hemingsay] (https://twitter.com/hemingsays) | [Source Code] (https://github.com/utsavchadha/ernest_hemingsays)
+* Zach -- [Ernest Hemingsay](https://twitter.com/hemingsays) | [Source Code](https://github.com/utsavchadha/ernest_hemingsays)
 
  
