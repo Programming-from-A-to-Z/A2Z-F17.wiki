@@ -7,6 +7,8 @@
 * [RiveScript website](https://www.rivescript.com/)
 * [RiveScript tutorial](https://www.rivescript.com/docs/tutorial)
 * [RiveScript + p5 Example](https://github.com/shiffman/A2Z-F17/tree/master/week4-chatbots/01_knockknock_rive), [online demo](https://shiffman.github.io/A2Z-F17/week4-chatbots/01_knockknock_rive/)
+* [RiveScript video tutorial](https://www.youtube.com/watch?v=wf8w1BJb9Xc)
+* [RiveScript + p5.js video tutorial](https://www.youtube.com/watch?v=zGe1m_bLOFk)
 
 ## p5.Speech
 * [p5.Speech website](http://ability.nyu.edu/p5.js-speech/)
