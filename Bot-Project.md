@@ -10,7 +10,7 @@
 ## Links to your bot / blog post below
 * Nouf - [I-am-not-your-bot](http://www.noufaljo.com/?p=377)
 * Koji - [GifSender](https://github.com/orz-orz-orz-orz-orz/a2z/tree/master/chat_bot) Alexa Skill
-* Yeseul -- 
+* Yeseul -- [Wording Train](http://yeseul-itp.tumblr.com/post/166251942352/wording-train-alexa-skill)
 * Richard -- 
 * Michael 
 * Swapna 
