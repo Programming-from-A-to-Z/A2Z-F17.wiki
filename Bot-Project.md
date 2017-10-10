@@ -20,7 +20,7 @@
 * Laura -- [Regretful_bot](https://twitter.com/Regretful_bot)
 * Kenzo -- 
 * Nitish -- [The wise one](http://www.nitishitp.com/programming-a2z/2017/10/10/alexa-skill) Alexa skill
-* Paula --
+* Paula -- [Community? Twitter Bot](http://www.paulaleonvendagar.com/2017/10/10/dreams-archive-and-displayer/).
 * Annie -- [Yes or No](http://www.sseyyo.com/2017/10/10/899/)
 * Utsav -- [Ernest Hemingsay](https://twitter.com/hemingsays) | [Source Code](https://github.com/utsavchadha/ernest_hemingsays)
 * Zach -- 
