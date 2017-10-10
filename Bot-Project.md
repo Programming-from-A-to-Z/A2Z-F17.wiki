@@ -22,7 +22,6 @@
 * Nitish -- [The wise one](http://www.nitishitp.com/programming-a2z/2017/10/10/alexa-skill) Alexa skill
 * Paula --
 * Annie --
-* Utsav --
-* Zach -- [Ernest Hemingsay](https://twitter.com/hemingsays) | [Source Code](https://github.com/utsavchadha/ernest_hemingsays)
-
+* Utsav -- [Ernest Hemingsay](https://twitter.com/hemingsays) | [Source Code](https://github.com/utsavchadha/ernest_hemingsays)
+* Zach -- 
  
