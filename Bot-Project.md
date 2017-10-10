@@ -18,7 +18,7 @@
 * Tong --
 * Jenn -- [Language Penpal Bot](http://www.jennifertis.com/2017/10/10/programming-from-a2z-twitter-bot/)
 * Laura -- 
-* Kenzo -- 
+* Kenzo -- [Regretful_bot](https://twitter.com/Regretful_bot)
 * Nitish -- [The wise one](http://www.nitishitp.com/programming-a2z/2017/10/10/alexa-skill) Alexa skill
 * Paula --
 * Annie --
