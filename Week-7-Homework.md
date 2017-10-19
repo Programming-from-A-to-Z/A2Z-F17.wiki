@@ -9,6 +9,11 @@ Create an exercise around one of the following three topics (or combine more tha
 * Create a visualizaton to explain Bayesian reasoning: For inspiration you might consider this [Explaining Bayesian Problems](https://www.youtube.com/watch?v=D8VZqxcu0I0) video or [The Monty Hall Problem](https://en.wikipedia.org/wiki/Monty_Hall_problem).
 
 ### Word2Vec
+* Using the [color vectors example](https://github.com/shiffman/p5-word2vec/tree/master/word_color_vectors), compute the average color of a text or try one of the other ideas described in [Allison Parrish's tutorial](https://gist.github.com/aparrish/2f562e3737544cf29aaf1af30362f469)
+* Contribute to the [word2vec library](https://github.com/shiffman/p5-word2vec) itself: [list of issues](https://github.com/shiffman/p5-word2vec/issues)
+* Compute the average vector for a chunk of text (sentence, paragraph, longer text). Then display the words closest to that average vector.
+* Experiment with poetry generation using word vectors and average sentence vectors as in [Allison Parrish's tutorial](https://gist.github.com/aparrish/2f562e3737544cf29aaf1af30362f469).
+* Try generating word vectors by training off of your own data. Investigate [gensim](https://radimrehurek.com/gensim/models/word2vec.html)
 
 ### Context-Free Grammars
 * Invent your own grammar and use one of the [existing examples](https://github.com/shiffman/A2Z-F16/tree/master/week7-word2vec-cfg) to generate text with it.  [There](http://www.cs.utsa.edu/~wagner/CS3723/grammar/examples2.html) [are](http://cs.union.edu/~striegnk/courses/nlp-with-prolog/html/node37.html) [lots](http://marvin.cs.uidaho.edu/Teaching/CS445/grammar.html) of [example grammars](http://matt.might.net/articles/grammars-bnf-ebnf/) you can find online, though you will likely have to reformat them to be the grammar syntax from my example or JSON.
