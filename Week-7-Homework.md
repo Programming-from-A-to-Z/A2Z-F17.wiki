@@ -1,6 +1,4 @@
-## Due Tuesday, Oct 24
-
-### Resources:
+## Resources:
 * Arrow functions, `map()`, `reduce()`:
     * [Exploring JS Book](http://exploringjs.com/es6/ch_core-features.html#sec_from-func-expr-to-arrow-func)
     * [FunFunFunction Video](https://www.youtube.com/watch?v=6sQDTgOqh-I)
@@ -12,9 +10,11 @@
 * Word2Vec
     * [Allison Parrish Tutorial](https://gist.github.com/aparrish/2f562e3737544cf29aaf1af30362f469)
     * [JS word2vec code](https://github.com/shiffman/p5-word2vec) (in progress)
-Tracery and CFG:
+* Tracery and CFG:
     * [A2Z Notes](http://shiffman.net/a2z/cfg/)
     * [Tracery](http://tracery.io/)
+
+## Assignment (Due Tues, Oct 24)
 
 Create an exercise around one of the following three topics (or combine more than one!). Feel free to build on top of something you've done previously this semester or start something new. There are a lot of ideas below, just pick one small thing to try!
 
