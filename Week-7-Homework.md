@@ -1,6 +1,6 @@
 ## Due Tuesday, Oct 24
 
-Create an exercise around one of the following three topics (or combine more than one!). Feel free to build on top of something you've done previously this semester or start something new.
+Create an exercise around one of the following three topics (or combine more than one!). Feel free to build on top of something you've done previously this semester or start something new. There are a lot of ideas below, just pick one small thing to try!
 
 ### Bayesian Classification
 * Use the [Bayes Classifier](https://github.com/shiffman/bayes-classifier-js) library to build a simple example that classifies text according to some training data. What happens with training data from user input vs. larger datasets from, for example, [Project Gutenberg](https://www.gutenberg.org/).
