@@ -3,6 +3,10 @@
 Create an exercise around one of the following three topics (or combine more than one!). Feel free to build on top of something you've done previously this semester or start something new.
 
 ### Bayesian Classification
+* Use the [Bayes Classifier](https://github.com/shiffman/bayes-classifier-js) library to build a simple example that classifies text according to some training data. What happens with training data from user input vs. larger datasets from, for example, [Project Gutenberg](https://www.gutenberg.org/).
+* Contribute to the [Bayes Classifier](https://github.com/shiffman/bayes-classifier-js) library itself: [list of issues](https://github.com/shiffman/bayes-classifier-js/issues)
+* Try one of these other two Bayes classifier libraries: [TTEZEL](https://github.com/ttezel/bayes), [NODE NATURAL](https://github.com/NaturalNode/natural#classifiers)
+* Create a visualizaton to explain Bayesian reasoning: For inspiration you might consider this [Explaining Bayesian Problems](https://www.youtube.com/watch?v=D8VZqxcu0I0) video or [The Monty Hall Problem](https://en.wikipedia.org/wiki/Monty_Hall_problem).
 
 ### Word2Vec
 
