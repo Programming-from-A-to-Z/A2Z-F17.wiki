@@ -4,6 +4,7 @@
 * [Week 2](https://github.com/shiffman/A2Z-F17/wiki/Week-2-Homework)
 * [Week 3](https://github.com/shiffman/A2Z-F17/wiki/Week-3-Homework)
 * [Bot Project](https://github.com/shiffman/A2Z-F17/wiki/Bot-Project)
+* [Week 7](https://github.com/shiffman/A2Z-F17/wiki/Week-7-Homework)
 
 ## Other pages
 
