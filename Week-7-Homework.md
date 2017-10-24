@@ -51,7 +51,7 @@ Create an exercise around one of the following three topics (or combine more tha
 * Nouf - 
 * Yeseul -- 
 * Richard -- [Word2Vec - 2Color....2WordAgain](https://www.richardlapham.com/itp/2017/10/24/color-word2vec)
-* Michael -- [Context Free Music](https://iamnotdocumentedyetbutiamavailablefordemo.mgs.nyc/)
+* Michael -- [Forest : Tree - (context free music)](https://iamnotdocumentedyetbutiamavailablefordemo.mgs.nyc/)
 * Swapna
 * Melissa --
 * Tong --
