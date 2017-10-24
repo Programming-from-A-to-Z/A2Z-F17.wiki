@@ -55,7 +55,7 @@ Create an exercise around one of the following three topics (or combine more tha
 * Swapna
 * Melissa --
 * Tong --
-* Jenn -- 
+* Jenn -- [Good News Generator, using Tracery example](https://jenntis.github.io/A2Z-Week7/)
 * Laura -- 
 * Kenzo --
 * Nitish -- 
