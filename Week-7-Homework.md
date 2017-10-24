@@ -50,7 +50,7 @@ Create an exercise around one of the following three topics (or combine more tha
 * Koji, [learn about nltk and gensim](https://github.com/orz-orz-orz-orz-orz/a2z/tree/master/week7)
 * Nouf - 
 * Yeseul -- 
-* Richard --
+* Richard -- [Word2Vec - 2Color....2WordAgain](https://www.richardlapham.com/itp/2017/10/24/color-word2vec)
 * Michael -- [Context Free Music](https://iamnotdocumentedyetbutiamavailablefordemo.mgs.nyc/)
 * Swapna
 * Melissa --
