@@ -48,3 +48,18 @@ Create an exercise around one of the following three topics (or combine more tha
 ## Homework Links
 * name, links, etc.
 * Koji, [learn about nltk and gensim](https://github.com/orz-orz-orz-orz-orz/a2z/tree/master/week7)
+* Nouf - 
+* Yeseul -- 
+* Richard --
+* Michael
+* Swapna
+* Melissa --
+* Tong --
+* Jenn -- 
+* Laura -- 
+* Kenzo --
+* Nitish -- 
+* Paula -- 
+* Annie --
+* Utsav --
+* Zach --
