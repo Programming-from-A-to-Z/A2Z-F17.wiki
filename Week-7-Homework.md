@@ -59,7 +59,7 @@ Create an exercise around one of the following three topics (or combine more tha
 * Laura -- 
 * Kenzo --
 * Nitish -- 
-* Paula -- 
+* Paula -- [Even dreams think] (http://www.paulaleonvendagar.com/2017/10/24/poetry-with-markov-and-rita/)
 * Annie --
 * Utsav --
 * Zach --
