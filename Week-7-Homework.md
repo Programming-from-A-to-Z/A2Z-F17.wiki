@@ -51,7 +51,7 @@ Create an exercise around one of the following three topics (or combine more tha
 * Nouf - 
 * Yeseul -- 
 * Richard --
-* Michael
+* Michael -- [Context Free Music](https://iamnotdocumentedyetbutiamavailablefordemo.mgs.nyc/)
 * Swapna
 * Melissa --
 * Tong --
