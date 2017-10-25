@@ -23,5 +23,5 @@
 * Paula -- [Community? Twitter Bot](http://www.paulaleonvendagar.com/2017/10/10/dreams-archive-and-displayer/).
 * Annie -- [Yes or No](http://www.sseyyo.com/2017/10/10/899/)
 * Utsav -- [Ernest Hemingsay](https://twitter.com/hemingsays) | [Source Code](https://github.com/utsavchadha/ernest_hemingsays)
-* Zach -- 
+* Zach -- [News Locations](http://zachcoble.com/itp/a2z-midterm/) | [bot](https://twitter.com/botamongbots)
  
