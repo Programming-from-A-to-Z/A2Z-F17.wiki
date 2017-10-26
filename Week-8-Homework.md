@@ -1,0 +1,30 @@
+Use a markov chain or LSTM to generate text. It's not required to write new code for this assignment, you can use the examples verbatim but try new source texts and think about the context and design for the output.  Here are some approaches you could take:
+* Use one of the [existing examples](https://github.com/shiffman/A2Z-F17/tree/gh-pages/week7-markov-lstm) to generate text and pick different inputs.  Play with the "order" and "maximum" length variables.  Try mixing multiple texts.  Copy paste your favorite outputs from the browser and document in a blog post.
+* Use a markov chain on something other than text.  Record your own sequence of daily habits.  Try musical notes.  Could pixel colors be evaluated as a markov chain?  What else?
+* Animate the process of the markov chain in action.
+* Visualize n-gram frequencies.
+* Create a bot that generates its output based on a markov chain.
+* Use one of the pre-trained models to generate text with an LSTM (pre-trained models coming soon!)
+* Try researching a machine learing framework ([here are some options]()) and see if you can generate text with an RNN/LSTM.
+
+## Questions?
+* add your question here
+
+## Homework Links
+* name, links, etc.
+* Koji --
+* Nouf - 
+* Yeseul -- 
+* Richard -- 
+* Michael -- 
+* Swapna -- 
+* Melissa --
+* Tong --
+* Jenn -- 
+* Laura -- 
+* Kenzo --
+* Nitish -- 
+* Paula -- 
+* Annie --
+* Utsav --
+* Zach --
