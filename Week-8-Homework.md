@@ -1,3 +1,11 @@
+## Resources
+* [Markov chain notes and videos](http://shiffman.net/a2z/markov/)
+* [Markov code examples](https://github.com/shiffman/A2Z-F17/tree/master/week8-markov-lstm)
+* [Notes on LSTM](https://github.com/shiffman/A2Z-F17/blob/master/week8-markov-lstm/README.md)
+* [p5-deeplearn-js LSTM example 1](https://github.com/ITPNYU/p5-deeplearn-js/tree/master/examples/plainjs/lstm_1), [p5-deeplearn-js LSTM example 2](https://github.com/ITPNYU/p5-deeplearn-js/tree/master/examples/plainjs/lstm_1)
+* [Notes on how to train your own LSTM for p5-deeplearn-js](https://github.com/ITPNYU/p5-deeplearn-js/blob/master/training/lstm/README.md)
+
+## Assignment
 Use a markov chain or LSTM to generate text. It's not required to write new code for this assignment, you can use the examples verbatim but try new source texts and think about the context and design for the output.  Here are some approaches you could take:
 * Use one of the [existing examples](https://github.com/shiffman/A2Z-F17/tree/gh-pages/week7-markov-lstm) to generate text and pick different inputs.  Play with the "order" and "maximum" length variables.  Try mixing multiple texts.  Copy paste your favorite outputs from the browser and document in a blog post.
 * Use a markov chain on something other than text.  Record your own sequence of daily habits.  Try musical notes.  Could pixel colors be evaluated as a markov chain?  What else?
