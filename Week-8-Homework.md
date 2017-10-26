@@ -12,8 +12,8 @@ Use a markov chain or LSTM to generate text. It's not required to write new code
 * Animate the process of the markov chain in action.
 * Visualize n-gram frequencies.
 * Create a bot that generates its output based on a markov chain.
-* Use one of the pre-trained models to generate text with an LSTM (pre-trained models coming soon!)
-* Try researching a machine learing framework ([here are some options]()) and see if you can generate text with an RNN/LSTM.
+* Use one of the pre-trained models to generate text with an [LSTM and p5-deeplearn](https://github.com/ITPNYU/p5-deeplearn-js/tree/master/examples/plainjs) (pre-trained models coming soon!)
+* Try researching a machine learning framework ([here are some options](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/tree/master/week6-rnn-tensorflow#related-open-source-frameworks)) and see if you can generate text with an RNN/LSTM.
 
 ## Questions?
 * add your question here
