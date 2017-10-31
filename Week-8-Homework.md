@@ -23,7 +23,7 @@ Use a markov chain or LSTM to generate text. It's not required to write new code
 * Koji --
 * Nouf - 
 * Yeseul -- [Pattern Generator using Markov Chain](http://yeseul-itp.tumblr.com/post/166978501937/pattern-generation-using-markov-chain)
-* Richard -- 
+* Richard -- [LSTM trained on classifier] (https://www.richardlapham.com/itp/2017/10/30/lstm-trained-on-classifier?rq=lstm)
 * Michael -- 
 * Swapna -- 
 * Melissa --
