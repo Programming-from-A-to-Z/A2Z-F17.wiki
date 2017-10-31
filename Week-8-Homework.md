@@ -29,7 +29,7 @@ Use a markov chain or LSTM to generate text. It's not required to write new code
 * Melissa --
 * Tong --
 * Jenn -- 
-* Laura -- 
+* Laura -- [Context-Free Counterpoint](https://lauraykerr.github.io/cf-counterpoint/index.html) (Experimenting with last week's topic)
 * Kenzo --
 * Nitish -- 
 * Paula -- 
