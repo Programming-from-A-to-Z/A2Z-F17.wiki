@@ -25,7 +25,7 @@ Use a markov chain or LSTM to generate text. It's not required to write new code
 * Yeseul -- [Pattern Generator using Markov Chain](http://yeseul-itp.tumblr.com/post/166978501937/pattern-generation-using-markov-chain)
 * Richard -- [LSTM trained on classifier](https://www.richardlapham.com/itp/2017/10/30/lstm-trained-on-classifier?rq=lstm)
 * Michael -- 
-* Swapna -- 
+* Swapna -- [recipe generator](https://swapna17.github.io/AtoZ/swapnaweek8/)
 * Melissa -- [Jeopardy Generator first attempt](https://alpha.editor.p5js.org/full/HyMU1WLAb)
 * Tong --
 * Jenn -- 
