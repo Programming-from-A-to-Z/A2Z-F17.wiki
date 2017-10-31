@@ -26,7 +26,7 @@ Use a markov chain or LSTM to generate text. It's not required to write new code
 * Richard -- [LSTM trained on classifier](https://www.richardlapham.com/itp/2017/10/30/lstm-trained-on-classifier?rq=lstm)
 * Michael -- 
 * Swapna -- 
-* Melissa --
+* Melissa -- [Jeopardy Generator first attempt](https://alpha.editor.p5js.org/full/HyMU1WLAb)
 * Tong --
 * Jenn -- 
 * Laura -- [Context-Free Counterpoint](https://lauraykerr.github.io/cf-counterpoint/index.html) (Experimenting with last week's topic)
