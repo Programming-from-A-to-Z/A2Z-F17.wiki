@@ -28,5 +28,5 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Nitish -- [Do you need a word?](https://nitishsw.github.io/A2Z/week3/)
 * Paula --[dreams searcher](http://www.paulaleonvendagar.com/2017/09/26/dreams-searcher/),[Github](https://github.com/pauvic/AtoZ_myNewWork/tree/master/week3_paula_HW_AtoZ_nlp_json),
 * Annie --
-* Utsav --
+* Utsav -- [Corpora](https://github.com/dariusk/corpora/pull/288)
 * Zach [scraping/NER attempt](http://zachcoble.com/itp/a2z-wk3/)
