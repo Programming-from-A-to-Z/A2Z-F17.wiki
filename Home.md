@@ -6,6 +6,7 @@
 * [Bot Project](https://github.com/shiffman/A2Z-F17/wiki/Bot-Project)
 * [Week 7](https://github.com/shiffman/A2Z-F17/wiki/Week-7-Homework)
 * [Week 8](https://github.com/shiffman/A2Z-F17/wiki/Week-8-Homework)
+* [Final Project Proposals](https://github.com/shiffman/A2Z-F17/wiki/Final-Project-Proposals)
 
 ## Other pages
 
