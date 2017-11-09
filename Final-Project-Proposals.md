@@ -26,6 +26,21 @@ Put together final project proposal. It's up to you to best present your idea, b
 Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
 
 ### Nov 14
-
+* Richard --
+* Jenn --
+* Nitish --
+* Melissa --
+* Kenzo --
+* Yeseul --
+* Koji --
+* Paula --
 
 ### Nov 21
+* Nouf -
+* Laura --
+* Zach --
+* Swapna --
+* Annie --
+* Tong --
+* Utsav --
+* Michael --
