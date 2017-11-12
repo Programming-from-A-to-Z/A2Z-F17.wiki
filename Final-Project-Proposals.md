@@ -33,7 +33,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Kenzo --
 * Yeseul --
 * Koji --
-* Paula --
+* Paula -- Interactive Dream Archive http://www.paulaleonvendagar.com/2017/11/11/archive/
 
 ### Nov 21
 * Nouf -
