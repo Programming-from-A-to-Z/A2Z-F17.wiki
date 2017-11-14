@@ -30,7 +30,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Nitish --[clean news](http://www.nitishitp.com/programming-a2z/2017/11/14/final-project-propsal)
 * Kenzo -- [Subdex](http://www.kenzonakamura.com/SUBDEX)
 * Yeseul --
-* Koji -- Something with Voice Kit
+* Koji -- Something with Voice Kit/ML stuff
 * Paula -- Interactive Dream Archive http://www.paulaleonvendagar.com/2017/11/11/archive/
 
 ### Nov 21
