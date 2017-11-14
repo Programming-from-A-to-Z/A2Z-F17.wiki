@@ -30,7 +30,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Nitish --
 * Kenzo -- [Subdex](http://www.kenzonakamura.com/SUBDEX)
 * Yeseul --
-* Koji --
+* Koji -- Something with Voice Kit
 * Paula -- Interactive Dream Archive http://www.paulaleonvendagar.com/2017/11/11/archive/
 
 ### Nov 21
