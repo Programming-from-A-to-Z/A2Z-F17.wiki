@@ -27,7 +27,6 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 
 ### Nov 14
 * Richard --
-* Jenn --
 * Nitish --
 * Melissa --
 * Kenzo --
@@ -36,6 +35,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Paula -- Interactive Dream Archive http://www.paulaleonvendagar.com/2017/11/11/archive/
 
 ### Nov 21
+* Jenn --
 * Nouf -
 * Laura --
 * Zach --
