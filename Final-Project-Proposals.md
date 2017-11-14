@@ -26,7 +26,7 @@ Put together final project proposal. It's up to you to best present your idea, b
 Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
 
 ### Nov 14
-* Richard --
+* Richard -- [Sol Lewitt Generator](https://www.richardlapham.com/itp/2017/11/14/sol-lewitt-generator)
 * Nitish --
 * Kenzo --
 * Yeseul --
