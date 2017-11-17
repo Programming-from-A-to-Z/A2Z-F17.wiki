@@ -34,5 +34,5 @@
 * Nitish
 * Paula
 * Annie
-* Utsav
+* Utsav -- [Word Mash](https://utsavchadha.github.io/a2z-assignments/week2_wordmash/)
 * Zach
