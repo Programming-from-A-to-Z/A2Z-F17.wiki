@@ -38,7 +38,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Jenn --
 * Nouf -
 * Laura --
-* Zach --
+* Zach -- [Wikipediae](http://zachcoble.com/itp/a2z-final-proposal/)
 * Swapna --
 * Annie --
 * Tong --
