@@ -35,7 +35,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 
 ### Nov 21
 * Melissa --
-* Jenn --
+* Jenn -- [Good News](http://www.jennifertis.com/2017/11/21/programming-a-to-z-final-project-idea/)
 * Nouf -- [[Intimate Spaces]](https://docs.google.com/a/nyu.edu/presentation/d/1c7-IxKdVC9lwzd8wEzds2K2JZ822vYBsvnjGORSifOA/edit?usp=sharing)
 * Laura --
 * Zach -- [Wikipediae](http://zachcoble.com/itp/a2z-final-proposal/)
