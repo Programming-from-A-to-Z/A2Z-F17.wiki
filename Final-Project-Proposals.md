@@ -42,5 +42,5 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Swapna -- [Understand the news better](http://www.swapna.net/blog/2017/11/21/final-project-proposal/)
 * Annie -- http://www.sseyyo.com/2017/11/20/final-project-idea/ http://www.sseyyo.com/2017/11/21/final-project-2-2/
 * Tong --[Emoji Bot](https://www.notion.so/Final-Proposal-f2759d814fd74f4abc0774250100e2d8)
-* Utsav --
+* Utsav -- [Halexa](https://docs.google.com/presentation/d/1jycKrmFwr017nGuAbHLoWcXjMp9Xb9Fyl6pVpwd3XYk/edit#slide=id.p)
 * Michael --
