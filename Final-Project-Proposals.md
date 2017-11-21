@@ -39,7 +39,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Nouf -- [[Intimate Spaces]](https://docs.google.com/a/nyu.edu/presentation/d/1c7-IxKdVC9lwzd8wEzds2K2JZ822vYBsvnjGORSifOA/edit?usp=sharing)
 * Laura --
 * Zach -- [Wikipediae](http://zachcoble.com/itp/a2z-final-proposal/)
-* Swapna --
+* Swapna -- [Understand the news better](http://www.swapna.net/blog/2017/11/21/final-project-proposal/)
 * Annie --
 * Tong --
 * Utsav --
