@@ -40,7 +40,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Laura --
 * Zach -- [Wikipediae](http://zachcoble.com/itp/a2z-final-proposal/)
 * Swapna -- [Understand the news better](http://www.swapna.net/blog/2017/11/21/final-project-proposal/)
-* Annie --
+* Annie -- http://www.sseyyo.com/2017/11/20/final-project-idea/ http://www.sseyyo.com/2017/11/21/final-project-2-2/
 * Tong --
 * Utsav --
 * Michael --
