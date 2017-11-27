@@ -6,9 +6,11 @@ It's up to you to design your "user testing".  It can mean something different f
 
 If you are not sure how to design your testing, e-mail me and we'll discuss.
 
+
 ### Group A Presenters: 12:10 - 1:15
-* 
+* Zach, Nitish, Nouf, Richard, Tong, Swapna, Koji, Annie
 
 ### Group B Presenters: 1:35 - 2:40
-* 
+* Utsav & Michael, Melissa, Kenzo, Laura, Paula, Yeseul, Jenn
+
 
