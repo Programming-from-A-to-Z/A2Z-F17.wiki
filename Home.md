@@ -8,6 +8,7 @@
 * [Week 8](https://github.com/shiffman/A2Z-F17/wiki/Week-8-Homework)
 * [Final Project Proposals](https://github.com/shiffman/A2Z-F17/wiki/Final-Project-Proposals)
 * [User Testing](https://github.com/shiffman/A2Z-F17/wiki/User-Testing)
+* [Final Projects](https://github.com/shiffman/A2Z-F17/wiki/Final-Projects)
 
 ## Other pages
 
