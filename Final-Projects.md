@@ -12,7 +12,6 @@
 * If you are presenting outside of room 15, please indicate below.
 
 ## Final Project Documentation
-* Tong
 * Zach
 * Annie
 * Koji
@@ -20,6 +19,7 @@
 * Swapna
 * Nouf
 * Paula
+* Tong
 * BREAK
 * Yeseul
 * Michael, Utsav
