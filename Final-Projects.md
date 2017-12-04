@@ -14,12 +14,12 @@
 ## Final Project Documentation
 * Zach
 * Annie
+* Tong
 * Koji
 * Richard
 * Swapna
 * Nouf
 * Paula
-* Tong
 * BREAK
 * Yeseul
 * Michael, Utsav
