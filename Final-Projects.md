@@ -16,7 +16,7 @@
 * Annie
 * Tong
 * Koji
-* Richard
+* Richard [Robot Sol](https://twitter.com/EveryDaySol), [doc](https://www.richardlapham.com/itp/2017/11/14/sol-lewitt-generator)
 * Swapna
 * Nouf
 * Paula
