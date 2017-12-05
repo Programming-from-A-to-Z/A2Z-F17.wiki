@@ -25,6 +25,6 @@
 * Michael, Utsav
 * Nitish
 * Melissa
-* Jenn
+* Jenn [National Historic Landmark Bot](https://twitter.com/landmarkremindr)
 * Laura
 * Kenzo
