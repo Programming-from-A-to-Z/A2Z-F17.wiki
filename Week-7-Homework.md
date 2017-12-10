@@ -47,7 +47,7 @@ Create an exercise around one of the following three topics (or combine more tha
 
 ## Homework Links
 * name, links, etc.
-* Koji, [learn about nltk and gensim](https://github.com/orz-orz-orz-orz-orz/a2z/tree/master/week7)
+* Koji, [learn about nltk and gensim](https://github.com/kojikno/a2z/tree/master/week7)
 * Nouf - 
 * Yeseul -- 
 * Richard -- [Word2Vec - 2Color....2WordAgain](https://www.richardlapham.com/itp/2017/10/24/color-word2vec)
