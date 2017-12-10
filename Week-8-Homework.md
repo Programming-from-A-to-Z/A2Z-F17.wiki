@@ -20,7 +20,7 @@ Use a markov chain or LSTM to generate text. It's not required to write new code
 
 ## Homework Links
 * name, links, etc.
-* Koji -- [Markov Chain Thesis question generator](https://orz-orz-orz-orz-orz.github.io/a2z/week8/)
+* Koji -- [Markov Chain Thesis question generator](https://kojikno.github.io/a2z/week8/)
 * Nouf - 
 * Yeseul -- [Pattern Generator using Markov Chain](http://yeseul-itp.tumblr.com/post/166978501937/pattern-generation-using-markov-chain)
 * Richard -- [LSTM trained on classifier](https://www.richardlapham.com/itp/2017/10/30/lstm-trained-on-classifier?rq=lstm)
