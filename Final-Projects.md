@@ -12,7 +12,7 @@
 * If you are presenting outside of room 15, please indicate below.
 
 ## Final Project Documentation
-* Zach
+* Zach [Wikipediae](http://zc14.hosting.nyu.edu/wikipediae/Special:Random), [doc](http://zachcoble.com/itp/a2z-final/)
 * Annie
 * Tong [Emoji Bot Post](https://www.notion.so/Emoji-Bot-ver-1-ver-2-654df6983a664648a5f8c4d82065e5ff)
 * Koji
