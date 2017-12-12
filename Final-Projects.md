@@ -17,7 +17,8 @@
 * Tong [Emoji Bot Post](https://www.notion.so/Emoji-Bot-ver-1-ver-2-654df6983a664648a5f8c4d82065e5ff)
 * Koji [Imitation Art Installation](https://github.com/kojikno/a2z/blob/master/final.md)
 * Richard [Robot Sol](https://twitter.com/EveryDaySol), [doc](https://www.richardlapham.com/itp/2017/11/14/sol-lewitt-generator)
-* Swapna [Performance with Alexa blog post](http://www.swapna.net/blog/2017/12/11/programming-a-to-z-finals/), * Nouf
+* Swapna [Performance with Alexa blog post](http://www.swapna.net/blog/2017/12/11/programming-a-to-z-finals/)
+* Nouf
 * Paula
 * BREAK
 * Yeseul
