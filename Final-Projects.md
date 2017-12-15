@@ -25,6 +25,6 @@
 * Michael, Utsav
 * Nitish
 * Melissa
-* Jenn [National Historic Landmark Bot](https://twitter.com/landmarkremindr)
+* Jenn [National Historic Landmark Bot](https://twitter.com/landmarkremindr), [documentation](https://github.com/JennTis/A2Z-Final)
 * Laura
 * Kenzo
