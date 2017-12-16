@@ -26,5 +26,5 @@
 * Nitish
 * Melissa
 * Jenn [National Historic Landmark Bot](https://twitter.com/landmarkremindr), [documentation](https://github.com/JennTis/A2Z-Final)
-* Laura
+* Laura [apologies-data](https://github.com/lauraykerr/apologies-data)
 * Kenzo
