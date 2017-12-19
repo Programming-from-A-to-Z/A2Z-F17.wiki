@@ -20,7 +20,7 @@
 
 ## Add your name / link to your assignment below
 
-* Koji -- [password checker](https://kojikno.github.io/a2z/week2_password_checker/), [repo](https://github.com/kojikno/a2z/tree/master/week2_password_checker) regular expressions
+* Koji -- [password checker](https://sleepy-maker.github.io/a2z/week2_password_checker/), [repo](https://github.com/sleepy-maker/a2z/tree/master/week2_password_checker) regular expressions
 * Yeseul -- [color extractor](https://pyeseul.github.io/a2z/week2_color_extractor/), [repo](https://github.com/pyeseul/a2z/tree/master/week2_color_extractor)
 * Nouf -- [Create-A-Story](http://138.197.87.20:3800/), pick words wisely before you drag them to box 
 * Richard -- [Regex Image](https://rlapham.github.io/JS/Regex%20Photo/), needs some fine and course tuning. 
