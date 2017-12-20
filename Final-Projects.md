@@ -22,7 +22,7 @@
 * Paula
 * BREAK
 * Yeseul
-* Michael, Utsav
+* Michael, Utsav [Halexa](https://itp.nyu.edu/classes/tpos-fall2017/final-project-halexa/)
 * Nitish
 * Melissa
 * Jenn [National Historic Landmark Bot](https://twitter.com/landmarkremindr), [documentation](https://github.com/JennTis/A2Z-Final)
