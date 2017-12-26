@@ -21,7 +21,7 @@
 * Nouf [memorySpace](https://github.com/noufali/memorySpace)
 * Paula [Dream Archive] http://www.paulaleonvendagar.com/2017/12/05/a-to-z-final-project_dream-archive-prototype/
 * BREAK
-* Yeseul
+* Yeseul [unit converter](http://yeseul-itp.tumblr.com/post/168217081732/unit-converter-chrome-extension)
 * Michael, Utsav [Halexa](https://itp.nyu.edu/classes/tpos-fall2017/final-project-halexa/)
 * Nitish
 * Melissa
